@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2006-04-06 14:35+0000\n"
+"POT-Creation-Date: 2006-04-06 14:58+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -317,11 +317,7 @@ msgstr ""
 msgid "Unable to listen on port: %1"
 msgstr ""
 
-#: src/debuggergpt/debuggergpt.cpp:334
-msgid "Algoritmo compilado com sucesso"
-msgstr ""
-
-#: src/debuggergpt/debuggergpt.cpp:376
+#: src/debuggergpt/debuggergpt.cpp:334 src/debuggergpt/debuggergpt.cpp:376
 msgid "Compilation successful"
 msgstr ""
 
